@@ -1,0 +1,53 @@
+{
+  "name": "tmux-pair-mcp",
+  "version": "0.3.1",
+  "description": "MCP server that lets an agent see and drive terminal apps in a tmux socket shared with a human",
+  "license": "(MIT OR Apache-2.0)",
+  "author": "AzoteGwei",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AzoteGwei/tmux-pair-mcp.git"
+  },
+  "homepage": "https://github.com/AzoteGwei/tmux-pair-mcp#readme",
+  "bugs": {
+    "url": "https://github.com/AzoteGwei/tmux-pair-mcp/issues"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "tmux",
+    "terminal",
+    "tui",
+    "ssh",
+    "agent"
+  ],
+  "type": "module",
+  "bin": {
+    "tmux-pair-mcp": "dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "docs",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE-APACHE",
+    "LICENSE-MIT"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "prepack": "npm run build",
+    "test": "pnpm build && node --test --test-concurrency=1 test/*.test.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "@napi-rs/canvas": "^1.2.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2"
+  }
+}
