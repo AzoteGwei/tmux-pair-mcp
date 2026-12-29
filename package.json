@@ -1,6 +1,6 @@
 {
   "name": "tmux-pair-mcp",
-  "version": "0.3.1",
+  "version": "0.3.2",
   "description": "MCP server that lets an agent see and drive terminal apps in a tmux socket shared with a human",
   "license": "(MIT OR Apache-2.0)",
   "author": "AzoteGwei",
